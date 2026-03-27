@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "mkdocs-actions"
-version = "0.24.0"
+version = "1.2.3"
 description = ""
 authors = ["Daisuke Sato <tiryoh@gmail.com>"]
 license = "MIT"
